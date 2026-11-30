@@ -31,7 +31,7 @@
 
 ## 同梱データとアプリ
 
-[架空の家具18件](data/products.csv)と[実行用SQL](sql/01-postgresql.sql)は本リポジトリに同梱しています。商品は6カテゴリ×3スタイル、価格はUSDです。実在する商品の広告・評価ではありません。検索用説明は英語、表示用商品名は日本語と英語です。
+[架空の家具18件](data/products.csv)と[実行用SQL](sql/01-postgresql.sql)は本リポジトリに同梱しています。主要クエリーは[PostgreSQL演習](docs/ja/02-postgresql.md#実行したsqlを確認)と[AI演習](docs/ja/03-ai.md)にコメント付きで掲載しているため、エディタを開かずに内容と実行結果を確認できます。商品は6カテゴリ×3スタイル、価格はUSDです。実在する商品の広告・評価ではありません。検索用説明は英語、表示用商品名は日本語と英語です。
 
 Zavaは[Microsoft Build 2026のリポジトリ](https://github.com/microsoft/Build26-DEM364-simplify-app-dev-with-cloud-native-postgresql-in-azure-horizondb)のReact画面を使い、[本教材のバックエンド](app/agent.mjs)から実際のHorizonDBと管理AIモデルを呼び出します。ベクトル検索・全文検索・グラフを同じDBにまとめる構成を体験できます。[上流との違いとデモの制約](docs/ja/04-zava.md#上流との違いとデモの制約)も確認してください。
 

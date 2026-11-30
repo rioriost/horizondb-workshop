@@ -10,6 +10,8 @@
 
 空の専用HorizonDBで`sql/01-postgresql.sql`から`07-graph.sql`まで実行し、`08-verify.sql`の出力を確認します。18件すべて1536次元、両インデックス、パイプラインcompletedかつ3件、グラフ18件が期待値です。APIのHealthに加えてDesign My Roomを実行し、6段階の実トレース・モデル応答・予算内価格・エラー時にモック表示されないことを確認します。
 
+SQLの読み合わせには、[PostgreSQL演習の抜粋](02-postgresql.md#実行したsqlを確認)と[AI演習の抜粋](03-ai.md)を使えます。どちらも主要クエリーをコメント付きで掲載しています。実行は各節の`\i`で行い、抜粋の追加実行は不要であることを案内してください。
+
 参加者と同じ会場回線でTLS、DBのFirewall、アプリのIP制限、NATの固定送信元IP、Key Vaultのプライベート接続を確認します。`azd up`で空環境から初期化とアプリ配信まで通し、`azd down --purge`で専用グループ、Container Appsの管理用グループ、削除済みKey Vaultが残らないことを確認します。授業では`azd provision`→SQL演習→`azd deploy`の順にし、開催前にnpm準備を済ませます。作成、再起動、モデル準備、配信、推論の時間を測定してください。
 
 Cloud Shellで開催する場合は、`AZURE_CLIENT_IP`とブラウザーの`AZURE_HTTP_CLIENT_IP`を分けて確認します。HTTPSでは両方のIPを許可し、DBにはブラウザー用のIPを追加しません。Cloud Shellからの自動動作確認と、参加者のブラウザーからの操作の両方を確認してください。

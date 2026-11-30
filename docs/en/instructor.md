@@ -10,6 +10,8 @@ Rehearse post-creation portal consent and recovery of an interrupted configurati
 
 On an empty dedicated cluster, execute SQL 01–07 and inspect 08. Expect 18 embeddings of 1536 dimensions, both indexes, a completed pipeline with three output rows and 18 graph products. Check Health, then actually click Design My Room and verify six live trace stages, model responses, prices within budget and no mock-success behavior on failures.
 
+Use the commented excerpts in the [PostgreSQL](02-postgresql.md#observe-standard-sql-behavior) and [AI](03-ai.md) chapters for the SQL walkthrough. Explain that participants execute each section's `\i` command, not the excerpts again.
+
 Rehearse venue-network TLS, database firewalls, application IP restrictions, fixed NAT egress and private Key Vault connectivity. Run `azd up` from an empty environment, then `azd down --purge`; verify the dedicated group, Container Apps-managed group and deleted vault are gone. For teaching, use `azd provision` → SQL exercises → `azd deploy`, with npm preparation completed beforehand. Measure creation, restarts, model readiness, deployment and inference.
 
 For Cloud Shell, verify separate `AZURE_CLIENT_IP` and browser `AZURE_HTTP_CLIENT_IP` values. Allow both for HTTPS, but do not add the browser address to the database firewall. Check both the automatic verification from Cloud Shell and participant browser access.

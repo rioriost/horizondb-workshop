@@ -31,7 +31,7 @@ Start with `azd provision` to create the database and application infrastructure
 
 ## Included data and application
 
-The repository includes [18 fictional furniture products](data/products.csv) and [executable SQL](sql/01-postgresql.sql): six categories, three styles and USD prices. Ratings are invented, not endorsements. Search descriptions are English; display names are Japanese and English.
+The repository includes [18 fictional furniture products](data/products.csv) and [executable SQL](sql/01-postgresql.sql). The [PostgreSQL](docs/en/02-postgresql.md#observe-standard-sql-behavior) and [AI](docs/en/03-ai.md) chapters include commented query excerpts to read alongside the output without opening an editor. Products span six categories and three styles, with USD prices. Ratings are invented, not endorsements. Search descriptions are English; display names are Japanese and English.
 
 Zava reuses the React UI from the [Microsoft Build 2026 repository](https://github.com/microsoft/Build26-DEM364-simplify-app-dev-with-cloud-native-postgresql-in-azure-horizondb). The [workshop backend](app/agent.mjs) calls real HorizonDB functions and managed models, combining vectors, full-text search and graph data in one database. Read the [differences and limitations](docs/en/04-zava.md#upstream-differences-and-demo-limitations).
 
